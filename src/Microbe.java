@@ -108,6 +108,3 @@ public class Microbe {
         return daughter;
     }
     }
-}
-
-
