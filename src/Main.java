@@ -11,7 +11,7 @@ public class Main {
         Microbe beta = new Microbe("Beta", "Bacteria", 95, 1.0);
         Microbe gamma = new Microbe("Gamma", "Fungi", 60, 2.0);
         Microbe delta = new Microbe("Delta", "Fungi", 10, 10.0);
-        Microbe student = new Microbe("YourName", "Bacteria", 80, 1.0);
+        Microbe student = new Microbe("Aiym", "Bacteria", 80, 1.0);
 
         // 3. Test invalid values
         Microbe invalid = new Microbe("", "", 150, 20.0);

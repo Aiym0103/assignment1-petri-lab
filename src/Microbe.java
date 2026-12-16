@@ -107,4 +107,15 @@ public class Microbe {
 
         return daughter;
     }
+    @Override
+    public String toString() {
+        String status = alive ? "alive" : "dead";
+
+        return "Microbe{name='" + name +
+                "', species='" + species +
+                "', generation=" + generation +
+                ", energy=" + energy +
+                ", size=" + size +
+                ", status=" + status + "}";
+    }
     }
